@@ -1,0 +1,20 @@
+{
+  "name": "hanndbleaders",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "parcel index.html",
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "parcel": "^2.15.4",
+    "parcel-transformer-handlebars": "^1.0.0"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.8"
+  }
+}
